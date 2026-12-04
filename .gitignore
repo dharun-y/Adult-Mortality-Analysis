@@ -1,0 +1,19 @@
+# R temporary files
+.RData
+.Rhistory
+.Ruserdata
+
+# RStudio project settings
+.Rproj.user/
+
+# R environment
+renv/library/
+renv/staging/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
